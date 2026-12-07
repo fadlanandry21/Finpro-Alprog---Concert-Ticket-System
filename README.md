@@ -608,14 +608,14 @@ dan autentikasi sederhana.
   ------------------------------------------------------------------------------------------
   Anggota                 Fokus pekerjaan         Nama / NIM
   ----------------------- ----------------------- ------------------------------------------
-  Anggota 1               Struktur data, file,    \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+  Fadlan Andry Al Faris   Struktur data, file,    \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
                           Create, Read            
 
-  Anggota 2               Update, Delete, stok,   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+  Rifqi Setya Perdana     Update, Delete, stok,   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
                           kategori, perhitungan,  
                           validasi                
 
-  Anggota 3               Menu, login, tampilan,  \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+  Kevin Caesario Budiman  Menu, login, tampilan,  \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
                           Searching, Sorting,     
                           integrasi               
   ------------------------------------------------------------------------------------------
@@ -760,37 +760,6 @@ Pastikan hanya ada satu definisi `main()`.
 
 16. Kredensial Admin tidak boleh ditampilkan pada menu publik.
 
-## Rencana Pengerjaan
-
-  -----------------------------------------------------------------------
-  Tanggal                             Target
-  ----------------------------------- -----------------------------------
-  5--6 Desember 2026                  Menyepakati struct, format file,
-                                      role, hak akses, aturan stok,
-                                      harga, dan workflow.
-
-  7--8 Desember 2026                  Mengembangkan load, save, generate
-                                      ID, validasi, stok, perhitungan,
-                                      menu awal, dan login Admin.
-
-  9--10 Desember 2026                 Mengembangkan Create, Read, Update,
-                                      Delete, kategori, Search, dan
-                                      Sorting.
-
-  11--12 Desember 2026                Integrasi seluruh modul dan
-                                      pengujian bersama.
-
-  13--15 Desember 2026                Menyusun laporan project.
-
-  16 Desember 2026                    Merekam video presentasi bagian
-                                      masing-masing.
-
-  17 Desember 2026                    Pemeriksaan akhir source code,
-                                      laporan, dan video.
-
-  18 Desember 2026                    Batas akhir pengumpulan pukul 23.59
-                                      WIB.
-  -----------------------------------------------------------------------
 
 ## Pengujian
 
@@ -857,40 +826,6 @@ Pastikan hanya ada satu definisi `main()`.
                                                      dahulu.
   ------------------------------------------------------------------------
 
-## Dokumentasi dan Pengumpulan
-
-### Laporan
-
--   Studi kasus: masalah nyata yang melatarbelakangi pembuatan sistem,
-    disertai referensi.
--   Penjelasan fitur dan perbedaan hak akses User dan Admin.
--   Penjelasan proses login Admin.
--   Penjelasan struktur data dan file handling.
--   Penjelasan pengelolaan kategori, harga, stok, dan data pemesan.
--   Penjelasan proses perhitungan harga.
--   Workflow dan flowchart sistem.
--   Screenshot Create, Read, Update, Delete, Login, pengelolaan
-    kategori, Search, dan Sorting.
--   Screenshot pesan error dan validasi input beserta penjelasannya.
--   Source code dalam bentuk teks.
--   Referensi dan pembagian tugas sesuai pekerjaan sebenarnya.
-
-### Video Presentasi
-
-Setiap anggota merekam penjelasan sesuai tanggung jawab masing-masing.
-Presentasi perlu mencakup konsep pemrograman yang digunakan, penjelasan
-function, serta demonstrasi fitur yang dibuat.
-
-### Checklist Pengumpulan
-
--   [ ] Laporan PDF sesuai template.
--   [ ] Source code: Menu, Input, Output, CRUD, File, Searching,
-    Sorting, Login, dan pengelolaan kategori/stok.
--   [ ] File data `.txt`.
--   [ ] Video presentasi (boleh berupa tautan YouTube).
--   [ ] PPT jika digunakan.
--   [ ] Tabel pembagian tugas sesuai pekerjaan sebenarnya.
--   [ ] Seluruh anggota memahami kode program.
 
 ------------------------------------------------------------------------
 
@@ -899,21 +834,20 @@ function, serta demonstrasi fitur yang dibuat.
   -------------------------------------------------------------------------------------------------------------
   Peran                   Nama                                       NIM
   ----------------------- ------------------------------------------ ------------------------------------------
-  Anggota 1 --- Data,     \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+  Fadlan Andry Al Faris --- Data,     \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
   File, Create, Read                                                 
 
-  Anggota 2 --- Update,   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+  Rifqi Setya Perdana --- Update,   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
   Delete, Stok, Kategori,                                            
   Logika                                                             
 
-  Anggota 3 --- Menu,     \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+  Kevin Caesario Budiman --- Menu,     \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
   Login, Search, Sort,                                               
   Integrasi                                                          
   -------------------------------------------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
-**Mata Kuliah:** Algorithm and Programming (COMP6360004)\
+**Mata Kuliah:** Algorithm and Programming \
 **Project:** Sistem Tiket Konser\
 **Tahun:** 2026\
-**Deadline:** 18 Desember 2026, 23.59 WIB
