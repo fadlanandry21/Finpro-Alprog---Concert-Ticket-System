@@ -615,9 +615,9 @@ dan autentikasi sederhana.
                           kategori, perhitungan,  
                           validasi                
 
-  Kevin Caesario Budiman  Menu, login, tampilan,  \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-                          Searching, Sorting,     
-                          integrasi               
+
+ Kevin Caesario Budiman  Menu, login, tampilan,  \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Searching, Sorting, integrasi
+
   ------------------------------------------------------------------------------------------
 
 ### Aturan Integrasi
@@ -843,7 +843,8 @@ Pastikan hanya ada satu definisi `main()`.
 
   Kevin Caesario Budiman --- Menu,     \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
   Login, Search, Sort,                                               
-  Integrasi                                                          
+  Integrasi 
+  
   -------------------------------------------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
