@@ -99,3 +99,27 @@ void createOrder(void) {
 
     printf("Pesanan berhasil dibuat untuk %s dengan ID tiket %d.\n", customerName, newTicket.id);
 }
+
+void readOrderByID(void) {
+    int targetID;
+    puts("\n========== CARI PESANAN BERDASARKAN ID ==========");
+    if (!inputInteger("Masukkan ID pesanan: ", &targetID)) {
+        puts("Terjadi kesalahan saat membaca ID tiket.");
+        return;
+    }
+
+    for (int i = 0; i < jumlahPesanan; i++) {
+        if (DaftarTicket[i].id == targetID) {
+            int index = findCategoryById(DaftarTicket[i].kategoriId);
+            printf("\nID Pesanan       : %d\n", DaftarTicket[i].id);
+            printf("Nama               : %s\n", DaftarTicket[i].nama);
+            printf("ID Kategori Tiket  : %d\n", index >= 0 ? DaftarTicket[i].kategoriId : "Tidak Tersedia");
+            printf("Jumlah Tiket       : %d\n", DaftarTicket[i].jumlah);
+            printf("Total              : Rp %lld\n", DaftarTicket[i].jumlah * DaftarKategori[index].harga);
+            return;
+        }
+    }
+
+    printf("Pesanan dengan ID %d tidak ditemukan.\n", targetID);
+
+}
